@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="weather-container">
+            <div class="input-weather">
+                <input type="text" id="weatherId" placeholder="Well! what's the weather of.....">
+                <img src="images/magnifying-glass.png" class="weather-icon" id="weather-button">
+            </div>
+            <div class="wether-info">
+                <img src="images/sun.png" class="sun-icon" id="sun-icon">
+                
+            </div>
+            <div class="temp">
+                    <h1><span id="temperature">--</span>°c</h1>
+                    <h2 id="city">--</h2>
+                </div>
+                <div class="humid">
+                    <div>
+                        <img src="images/humidity.png" class="humidity-icon">
+                    <h3 style="color:rgb(242, 238, 238)"><span id="humid-value">--</span>%<br><h4 style="color:rgb(242, 238, 238)">Humidity</h4></h3>
+                    </div>
+                    <div>
+                        <img src="images/wind.png" class="wind-icon">
+                        <h3 style="color:rgb(242, 238, 238)"><span id="wind-value">--</span><br><h4 style="color:rgb(242, 238, 238)">km/h</h4></h3>
+                    </div>
+                </div>
+        </div>
+    </div>
+    <audio id="test-audio" loop muted autoplay>
+  <source src="audio/nature.mp3" type="audio/mpeg">
+</audio>
+    <script src="script.js"></script>
+</body>
+</html>
