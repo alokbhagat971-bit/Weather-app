@@ -1,7 +1,8 @@
 const input=document.getElementById("weatherId");
 const btn=document.getElementById("weather-button");
 const url="https://api.openweathermap.org/data/2.5/weather?q=";
-const apikey="1da20a9c52f612401287be611944ee3c";
+const apikey = "YOUR_API_KEY_HERE";
+
 const icon=document.getElementById("sun-icon");
 function checkImg(newSrc){
     icon.classList.add("fade-out");
